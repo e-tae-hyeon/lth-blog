@@ -25,6 +25,10 @@ export default function RootLayout({
     <html lang="ko">
       <head>
         <link rel="icon" href="/favicon.ico" sizes="any" />
+        <meta
+          name="google-site-verification"
+          content="gB74mQy_cyWLA5ViJ-0sWJGMW1KoZS3PezfR2nD0NrY"
+        />
       </head>
 
       <body className={`${pretendard.className} tracking-[-0.01em]`}>
